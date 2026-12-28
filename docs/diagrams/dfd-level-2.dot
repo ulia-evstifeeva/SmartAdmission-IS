@@ -1,0 +1,28 @@
+digraph G {
+graph [bgcolor="white", fontname="DejaVu Sans", pad=0.25, nodesep=0.42, ranksep=0.72];
+node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#e9f2f8", color="#25638c", fontcolor="#172b46"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#334155", fontcolor="#172b46", arrowsize=.75];
+
+graph [rankdir=TB,label="DFD-02. Декомпозиция P3",labelloc=t,fontsize=19];
+u [label="E1 Абитуриент",shape=box,style=filled,fillcolor="#fff4d6"];
+p1 [label="P1
+Сессия",shape=ellipse];
+a [label="P3.1
+Получить профиль
+и проверить доступ",shape=ellipse,fillcolor="#d4eee9"];
+b [label="P3.2
+Фильтровать / ранжировать",shape=ellipse,fillcolor="#d4eee9"];
+c [label="P3.3
+Записать / прочитать
+и выдать результат",shape=ellipse,fillcolor="#d4eee9"];
+d2 [label="D2 profile",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+d3 [label="D3 catalog",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+d4 [label="D4 matches",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+u -> a [label="F3 Запрос"];p1 -> a [label="ID сессии"];d2 -> a [label="Профиль по ID"];
+a -> b [label="Параметры для расчёта"];a -> c [label="Ключ / снимок профиля
+для чтения; статус ошибки"];
+d3 -> b [label="Записи каталога"];b -> c [label="Список / ошибка"];
+c -> d4 [label="Результат"];d4 -> c [label="Последний результат"];
+c -> u [label="F6 Рекомендации / ошибки"];
+
+}

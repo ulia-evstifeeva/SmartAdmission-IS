@@ -1,0 +1,23 @@
+digraph G {
+graph [bgcolor="white", fontname="DejaVu Sans", pad=0.25, nodesep=0.42, ranksep=0.72];
+node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#e9f2f8", color="#25638c", fontcolor="#172b46"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#334155", fontcolor="#172b46", arrowsize=.75];
+
+graph [rankdir=TB,label="ER-01. Логическая модель текущей SQLite",labelloc=t,fontsize=19];
+node [shape=plain,style="",fontname="DejaVu Sans"];
+u [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#25638c"><TR><TD BGCOLOR="#d4eee9"><B>Учётная запись · users</B></TD></TR><TR><TD ALIGN="LEFT">PK id INTEGER<BR/>name · email UNIQUE<BR/>password_hash · salt<BR/>email_confirmed</TD></TR></TABLE>>];
+p [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#25638c"><TR><TD BGCOLOR="#e9f2f8"><B>Анкета · profile</B></TD></TR><TR><TD ALIGN="LEFT">PK id INTEGER (user_id логич.)<BR/>data TEXT (JSON)<BR/>education_level, field,<BR/>exam_score, budget_eur,<BR/>languages[], preferred_countries[]</TD></TR></TABLE>>];
+m [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#25638c"><TR><TD BGCOLOR="#e9f2f8"><B>Результат · matches</B></TD></TR><TR><TD ALIGN="LEFT">PK user_id INTEGER (логич.)<BR/>fingerprint TEXT<BR/>result TEXT (JSON)<BR/>updated_at TEXT</TD></TR></TABLE>>];
+c [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#25638c"><TR><TD BGCOLOR="#e9f2f8"><B>Программа · catalog</B></TD></TR><TR><TD ALIGN="LEFT">PK id INTEGER<BR/>payload TEXT (JSON)<BR/>name, program, country,<BR/>min_score, annual_cost_eur,<BR/>language, min_language_level</TD></TR></TABLE>>];
+s [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#94a3b8"><TR><TD BGCOLOR="#f1f5f9"><B>Настройка · settings</B></TD></TR><TR><TD ALIGN="LEFT">PK key TEXT<BR/>seeded (служебная)</TD></TR></TABLE>>];
+u -> p [label="1 : 0..1
+логическая связь ID",style=dashed];u -> m [label="1 : 0..1
+логическая связь ID",style=dashed];
+p -> m [label="снимок параметров
+1 : 0..1",style=dashed];c -> m [label="0..* : 0..*
+вложенные копии программ",style=dashed];
+s -> c [label="метка загрузки
+не внешний ключ",style=dotted];
+{rank=same;p;c;s}
+
+}

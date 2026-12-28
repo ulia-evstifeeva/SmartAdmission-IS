@@ -1,0 +1,18 @@
+digraph G {
+graph [bgcolor="white", fontname="DejaVu Sans", pad=0.25, nodesep=0.42, ranksep=0.72];
+node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#e9f2f8", color="#25638c", fontcolor="#172b46"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#334155", fontcolor="#172b46", arrowsize=.75];
+
+graph [rankdir=LR,label="DFD-00. Контекстная диаграмма",labelloc=t,fontsize=19];
+u [label="E1 Абитуриент
+(гость / сессия)",shape=box,style=filled,fillcolor="#fff4d6"];
+p [label="P0 SmartAdmission
+Регистрация • анкета • подбор",shape=ellipse,fillcolor="#d4eee9"];
+u -> p [label="F1 Данные регистрации / выхода
+F2 Параметры анкеты / запрос чтения
+F3 Запрос подбора / чтения"];
+p -> u [label="F4 Подтверждение / ошибки доступа
+F5 Анкета / ошибки валидации
+F6 Рекомендации / ошибки расчёта"];
+
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 730" width="1500" height="730"><defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#334155"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="750.0" y="32" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b46"><tspan x="750.0" dy="0">BPMN-01. Подбор программы по анкете</tspan></text>
+<text x="750.0" y="60" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#475569"><tspan x="750.0" dy="0">Pool: SmartAdmission — абитуриент и информационная система. Активная сессия — предусловие.</tspan></text>
+<rect x="40" y="90" width="1420" height="540" rx="0" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="40" y="90" width="118" height="230" rx="0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<rect x="40" y="320" width="118" height="310" rx="0" fill="#e9f2f8" stroke="#64748b" stroke-width="2"/>
+<text x="99" y="190" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="bold" fill="#172b46"><tspan x="99" dy="0">Абитуриент</tspan></text>
+<text x="99" y="450" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="bold" fill="#172b46"><tspan x="99" dy="0">Система</tspan></text>
+<polyline points="158,320 1460,320" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="185" r="19" fill="#fff" stroke="#25638c" stroke-width="2"/>
+<text x="200" y="229" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="normal" fill="#172b46"><tspan x="200" dy="0">Старт</tspan></text>
+<rect x="250" y="144" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="340.0" y="180.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="340.0" dy="0">Заполнить</tspan><tspan x="340.0" dy="20.0">анкету</tspan></text>
+<rect x="475" y="365" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="565.0" y="401.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="565.0" dy="0">Проверить</tspan><tspan x="565.0" dy="20.0">анкету</tspan></text>
+<polygon points="720,367 759,406 720,445 681,406" fill="#fff4d6" stroke="#9a6b14" stroke-width="2"/>
+<text x="720" y="414" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" font-weight="bold" fill="#172b46"><tspan x="720" dy="0">×</tspan></text>
+<text x="720" y="465" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="720" dy="0">Данные верны?</tspan></text>
+<rect x="520" y="145" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="610.0" y="181.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="610.0" dy="0">Исправить</tspan><tspan x="610.0" dy="20.0">данные</tspan></text>
+<rect x="810" y="365" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="900.0" y="401.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="900.0" dy="0">Сохранить</tspan><tspan x="900.0" dy="20.0">анкету</tspan></text>
+<rect x="820" y="144" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="910.0" y="180.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="910.0" dy="0">Запросить</tspan><tspan x="910.0" dy="20.0">подбор</tspan></text>
+<rect x="1050" y="365" width="180" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="1140.0" y="401.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="1140.0" dy="0">Отобрать и</tspan><tspan x="1140.0" dy="20.0">ранжировать</tspan></text>
+<rect x="1250" y="365" width="170" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="1335.0" y="401.725" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="bold" fill="#172b46"><tspan x="1335.0" dy="0">Сохранить /</tspan><tspan x="1335.0" dy="18.75">вернуть результат</tspan></text>
+<rect x="1235" y="144" width="170" height="82" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="1320.0" y="180.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="bold" fill="#172b46"><tspan x="1320.0" dy="0">Изучить</tspan><tspan x="1320.0" dy="20.0">рекомендации</tspan></text>
+<circle cx="1440" cy="185" r="12" fill="#fff" stroke="#25638c" stroke-width="5"/>
+<polyline points="219,185 250,185" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="430,185 450,185 450,406 475,406" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="655,406 681,406" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="720,367 720,260 610,260 610,227" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="748" y="285" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="748" dy="0">Нет: ошибка</tspan></text>
+<polyline points="520,185 470,185 470,110 340,110 340,144" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="759,406 810,406" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="785" y="393" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="785" dy="0">Да</tspan></text>
+<polyline points="900,365 900,226" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1000,185 1030,185 1030,406 1050,406" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1230,406 1250,406" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1335,365 1335,226" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="1405,185 1428,185" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="800" y="501" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="800" dy="0">Альтернатива при расчёте: пустая выдача — штатный результат; сбой каталога — сообщение об ошибке.</tspan></text>
+<text x="750" y="680" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#475569"><tspan x="750" dy="0">Легенда: круг — событие; скруглённый блок — задача; ромб × — исключающий шлюз; стрелка — поток управления.</tspan></text>
+</svg>

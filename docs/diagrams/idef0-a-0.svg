@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 540" width="1110" height="540"><defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#334155"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="555.0" y="32" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b46"><tspan x="555.0" dy="0">IDEF0 A-0. Персонализированный подбор</tspan></text>
+<text x="555.0" y="60" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#475569"><tspan x="555.0" dy="0">Контекстная функция: входы (I), управление (C), выходы (O), механизмы (M)</tspan></text>
+<rect x="355" y="200" width="405" height="160" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="557.5" y="259.07" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="bold" fill="#172b46"><tspan x="557.5" dy="0">A0</tspan><tspan x="557.5" dy="28.75">Поддержать выбор</tspan><tspan x="557.5" dy="28.75">образовательной программы</tspan></text>
+<polyline points="38,250 355,250" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="190" y="200" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="190" dy="0">I1 Данные регистрации</tspan><tspan x="190" dy="18.75">и параметры анкеты</tspan></text>
+<polyline points="38,320 355,320" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="190" y="270" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="190" dy="0">I2 Запросы подбора</tspan><tspan x="190" dy="18.75">и демонстрационный каталог</tspan></text>
+<polyline points="760,250 1070,250" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="910" y="200" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="910" dy="0">O1 Подтверждение,</tspan><tspan x="910" dy="18.75">сохранённая анкета</tspan></text>
+<polyline points="760,320 1070,320" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="910" y="270" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="910" dy="0">O2 Рекомендации,</tspan><tspan x="910" dy="18.75">сообщения об ошибках</tspan></text>
+<polyline points="470,105 470,200" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="365" y="91" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="365" dy="0">C1 Правила доступа</tspan><tspan x="365" dy="18.75">и валидации</tspan></text>
+<polyline points="650,105 650,200" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="700" y="91" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="700" dy="0">C2 Критерии фильтрации,</tspan><tspan x="700" dy="18.75">сортировки и хранения</tspan></text>
+<polyline points="470,492 470,360" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="370" y="460" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="370" dy="0">M1 Абитуриент,</tspan><tspan x="370" dy="18.75">веб-интерфейс</tspan></text>
+<polyline points="650,492 650,360" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="740" y="460" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="740" dy="0">M2 Flask, модули,</tspan><tspan x="740" dy="18.75">SQLite</tspan></text>
+</svg>

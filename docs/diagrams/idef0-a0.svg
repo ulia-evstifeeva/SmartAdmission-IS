@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1470 740" width="1470" height="740"><defs><marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#334155"/></marker></defs><rect width="100%" height="100%" fill="#fff"/>
+<text x="735.0" y="32" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="bold" fill="#172b46"><tspan x="735.0" dy="0">IDEF0 A0. Декомпозиция основной функции</tspan></text>
+<text x="735.0" y="60" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#475569"><tspan x="735.0" dy="0">Три функции интегрированного прототипа; управление входит сверху, механизмы снизу</tspan></text>
+<rect x="265" y="160" width="240" height="112" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="385.0" y="200.53" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#172b46"><tspan x="385.0" dy="0">A1</tspan><tspan x="385.0" dy="21.25">Создать аккаунт</tspan><tspan x="385.0" dy="21.25">и управлять сессией</tspan></text>
+<rect x="625" y="330" width="240" height="112" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="745.0" y="370.53" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#172b46"><tspan x="745.0" dy="0">A2</tspan><tspan x="745.0" dy="21.25">Сформировать</tspan><tspan x="745.0" dy="21.25">и сохранить анкету</tspan></text>
+<rect x="985" y="500" width="240" height="112" rx="6" fill="#e9f2f8" stroke="#25638c" stroke-width="2"/>
+<text x="1105.0" y="540.53" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#172b46"><tspan x="1105.0" dy="0">A3</tspan><tspan x="1105.0" dy="21.25">Подобрать</tspan><tspan x="1105.0" dy="21.25">и выдать программы</tspan></text>
+<polyline points="30,200 265,200" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="143" y="151" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="143" dy="0">Регистрационные данные</tspan><tspan x="143" dy="18.75">и запрос выхода</tspan></text>
+<polyline points="30,244 265,244" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="145" y="230" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="145" dy="0">Запрос доступа</tspan></text>
+<polyline points="505,195 565,195 565,350 625,350" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="610" y="251" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="610" dy="0">Активная</tspan><tspan x="610" dy="17.5">сессия</tspan></text>
+<polyline points="505,241 535,241 535,302 1435,302" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1015" y="285" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="1015" dy="0">Подтверждение / ошибка регистрации, выход</tspan></text>
+<polyline points="300,395 625,395" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="470" y="415" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="470" dy="0">Параметры анкеты</tspan></text>
+<polyline points="865,365 925,365 925,535 985,535" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="970" y="421" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="970" dy="0">Профиль</tspan><tspan x="970" dy="17.5">по user_id</tspan></text>
+<polyline points="865,411 900,411 900,465 1435,465" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1230" y="448" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="1230" dy="0">Анкета / ошибки</tspan></text>
+<polyline points="510,570 985,570" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="730" y="552" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="730" dy="0">Запрос подбора / чтения, каталог</tspan></text>
+<polyline points="1225,556 1435,556" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1333" y="513" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#172b46"><tspan x="1333" dy="0">Рекомендации /</tspan><tspan x="1333" dy="18.75">ошибки</tspan></text>
+<polyline points="385,97 385,160" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="385" y="88" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="385" dy="0">Правила регистрации</tspan><tspan x="385" dy="17.5">и сессии</tspan></text>
+<polyline points="745,267 745,330" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="745" y="258" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="745" dy="0">Правила заполнения</tspan></text>
+<polyline points="1105,437 1105,500" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1105" y="428" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="1105" dy="0">Критерии отбора</tspan></text>
+<polyline points="385,327 385,272" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="385" y="350" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="385" dy="0">Регистрация, SQLite</tspan></text>
+<polyline points="745,497 745,442" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="745" y="520" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="745" dy="0">Анкета, SQLite</tspan></text>
+<polyline points="1105,667 1105,612" fill="none" stroke="#334155" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1105" y="690" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="normal" fill="#172b46"><tspan x="1105" dy="0">Matching, SQLite</tspan></text>
+<text x="735" y="714" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="normal" fill="#475569"><tspan x="735" dy="0">I: данные / запросы / каталог   •   C: правила   •   O: ответы / анкета / рекомендации   •   M: модули и ресурсы</tspan></text>
+</svg>

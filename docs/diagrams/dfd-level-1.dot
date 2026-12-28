@@ -1,0 +1,28 @@
+digraph G {
+graph [bgcolor="white", fontname="DejaVu Sans", pad=0.25, nodesep=0.42, ranksep=0.72];
+node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#e9f2f8", color="#25638c", fontcolor="#172b46"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#334155", fontcolor="#172b46", arrowsize=.75];
+
+graph [rankdir=LR,label="DFD-01. Декомпозиция P0",labelloc=t,fontsize=19];
+u [label="E1 Абитуриент",shape=box,style=filled,fillcolor="#fff4d6"];
+p1 [label="P1
+Регистрация / сессия",shape=ellipse,fillcolor="#d4eee9"];
+p2 [label="P2
+Обработка анкеты",shape=ellipse,fillcolor="#d4eee9"];
+p3 [label="P3
+Подбор / чтение результата",shape=ellipse,fillcolor="#d4eee9"];
+d1 [label="D1 users",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+d2 [label="D2 profile",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+d3 [label="D3 catalog",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+d4 [label="D4 matches",shape=cylinder,style=filled,fillcolor="#f8fafc"];
+u -> p1 [label="F1"]; p1 -> u [label="F4"];
+u -> p2 [label="F2"]; p2 -> u [label="F5"];
+u -> p3 [label="F3"]; p3 -> u [label="F6"];
+p1 -> d1 [label="Запись аккаунта"];d1 -> p1 [label="Проверка уникальности"];
+p1 -> p2 [label="ID сессии"];p1 -> p3 [label="ID сессии"];
+p2 -> d2 [label="Анкета"];d2 -> p2 [label="Сохранённая анкета"];
+d2 -> p3 [label="Профиль по ID"];d3 -> p3 [label="Записи каталога"];
+p3 -> d4 [label="Результат"];d4 -> p3 [label="Последний результат"];
+{rank=same;p1;p2;p3} {rank=same;d1;d2;d3;d4}
+
+}

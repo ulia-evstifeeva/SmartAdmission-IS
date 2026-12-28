@@ -1,0 +1,29 @@
+digraph G {
+graph [bgcolor="white", fontname="DejaVu Sans", pad=0.25, nodesep=0.42, ranksep=0.72];
+node [fontname="DejaVu Sans", fontsize=12, shape=box, style="rounded,filled", fillcolor="#e9f2f8", color="#25638c", fontcolor="#172b46"];
+edge [fontname="DejaVu Sans", fontsize=10, color="#334155", fontcolor="#172b46", arrowsize=.75];
+
+graph [rankdir=LR,label="MM-01. Ментальная карта SmartAdmission", labelloc=t, fontsize=19];
+root [label="SmartAdmission
+подбор программ",fillcolor="#d4eee9",penwidth=2];
+u [label="Пользователи и роли"];
+f [label="Функции"];
+d [label="Сущности и данные"];
+p [label="Бизнес-процессы"];
+s [label="Источники данных"];
+r [label="Ограничения и риски"];
+root -> {u f d p s r} [arrowhead=none];
+u -> u1 [arrowhead=none]; u1 [label="Гость · абитуриент
+Администратор — перспектива",fillcolor="#f7f9fb"];
+f -> f1 [arrowhead=none]; f1 [label="Регистрация · анкета
+подбор · просмотр результата",fillcolor="#f7f9fb"];
+d -> d1 [arrowhead=none]; d1 [label="Учётная запись · анкета
+программа · результат · коды",fillcolor="#f7f9fb"];
+p -> p1 [arrowhead=none]; p1 [label="Создать аккаунт → заполнить
+анкету → рассчитать → изучить",fillcolor="#f7f9fb"];
+s -> s1 [arrowhead=none]; s1 [label="Ввод абитуриента
+локальный catalog.json (60)",fillcolor="#f7f9fb"];
+r -> r1 [arrowhead=none]; r1 [label="Условные данные · локальный запуск
+нет реального письма · не прогноз",fillcolor="#f7f9fb"];
+
+}
