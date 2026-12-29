@@ -62,12 +62,12 @@ cd SmartAdmission-IS
 Требуются Git, Docker Engine/Desktop и Docker Compose. Из корня репозитория:
 
 ```powershell
-docker compose -p smartadmission-is up -d --build
-docker compose -p smartadmission-is ps
+docker compose -f docker/compose.yaml -p smartadmission-is up -d --build
+docker compose -f docker/compose.yaml -p smartadmission-is ps
 curl.exe http://127.0.0.1:8000/api/health
 ```
 
-Открыть http://127.0.0.1:8000. API здоровья — http://127.0.0.1:8000/api/health. Остановка: `docker compose -p smartadmission-is down`. Не применять `-v`, если необходимо сохранить данные. Если уже запущен первый репозиторий, сначала остановить его Compose-проект либо для параллельной работы применить обычный запуск на другом порту; в исходном compose.yaml обе копии используют одно имя проекта и порт 8000 по умолчанию. Параметр -p отделяет проект и том новой копии, но не меняет порт.
+Открыть http://127.0.0.1:8000. API здоровья — http://127.0.0.1:8000/api/health. Остановка: `docker compose -f docker/compose.yaml -p smartadmission-is down`. Не применять `-v`, если необходимо сохранить данные. Если уже запущен первый репозиторий, сначала остановить его Compose-проект либо для параллельной работы применить обычный запуск на другом порту; в исходном compose.yaml обе копии используют одно имя проекта и порт 8000 по умолчанию. Параметр -p отделяет проект и том новой копии, но не меняет порт.
 
 ### Вариант 2 — Python (Windows PowerShell)
 
@@ -101,7 +101,7 @@ $py = ".\.venv\Scripts\python.exe"
 или из корня проекта:
 
 ```powershell
-docker build -f Dockerfile.test -t smartadmission-is:test .
+docker build -f docker/Dockerfile.test -t smartadmission-is:test .
 docker run --rm smartadmission-is:test
 ```
 
